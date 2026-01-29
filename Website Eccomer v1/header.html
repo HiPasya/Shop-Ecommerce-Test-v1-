@@ -1,0 +1,90 @@
+<header class="header" id="header">
+    <div class="header-navbar">
+        <div class="left-group">
+            <!-- MENU BUTTON -->
+            <button class="hamburger" id="hamburger">☰</button>
+            <!-- MENU ACTION -->
+            <div id="hamburger-item" class="hamburger-item">
+                <a href="index.html" class="menu-link">Home</a>
+                <a href="index.html#shop" class="menu-link">Shop</a>
+                <a href="cart.html" class="menu-link">Cart</a>
+                <a href="about.html" class="menu-link">About</a>
+                <a href="contact.html" class="menu-link">Contact</a>
+            </div>
+        
+            <!-- MENU BUTTON -->
+             <!-- LOGO -->
+            <a href="index.html">
+                <img src="assets/img/4776045.jpg" alt="Logo" class="logo">
+            </a>
+        </div>
+        <!-- END LOGO -->
+         <!-- SEARCH -->
+       <label class="search">
+  <div class="search-wrapper">
+
+    <input
+      type="text"
+      id="search-item"
+      class="search-input"
+      placeholder="Search..."
+    />
+
+    <button type="button" class="search-btn">
+      <svg
+        viewBox="0 0 24 24"
+        class="search-icon"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.5">
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z"
+        />
+      </svg>
+    </button>
+
+    <!-- HASIL SEARCH HARUS DI SINI -->
+    <div id="search-result" class="search-result"></div>
+
+  </div>
+</label>
+
+        <!-- END SEARCH -->
+         <!-- BUTTON CART -->
+        <div class="right-group">
+           <button class="cart" id="cart" style="position: relative;">
+  <img src="assets/img/shopping-cart.svg" alt="Cart">
+
+  <span id="cartCount" class="cart-badge">0</span>
+</button>
+
+            <!-- BUTTON CART ACTION -->
+             <div id="cart-overlay" class="cart-overlay"></div>
+             <div id="cart-sidebar" class="cart-sidebar">
+                <div id="cart-close" class="cart-close">
+                    <a href="#home" id="close-button" class="close-button">X</a>
+                </div>
+                        <div class="cart-actions">
+                            <button class="cart-view-button" id="cart-view-button">View Cart</button>
+                            <button class="cart-checkou-button" id="cart-checkou-button">Check Out</button>
+                            <button id="cart-countinue" class="cart-countinue">Countinue Shopping</button>
+                        </div>
+            </div>
+             <!-- END BUTTON CART ACTION -->
+            <!-- END BUTTON CART -->
+             <!-- LOGIN BUTTON -->
+              <a href="login.html" class="login-button" id="login-button">Login</a>
+              <div class="profile-container">
+        <button class="profile" id="profile">
+            <img src="assets/img/user.png" class="profile-photo">
+        </button>
+        
+        <div class="logout-menu" id="logout-menu">
+            <a class="Logout-btn">Logout</a>
+        </div>
+    </div>
+    </div>
+</header>
+    <!-- END HEADER -->

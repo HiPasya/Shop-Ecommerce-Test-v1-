@@ -1,0 +1,126 @@
+/* Container Utama */
+.product-container {
+  display: flex;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+/* Gambar */
+.product-image-section {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.product-image-section img {
+  width: 100%;
+  transition: transform 0.3s ease;
+}
+
+.product-image-section img:hover {
+  transform: scale(1.05);
+}
+
+/* Info Produk */
+.product-info-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.product-title {
+  font-size: 2.5rem;
+  margin-bottom: 25px;
+  color: #222;
+  text-align: left; /* Ubah ke center jika ingin di tengah */
+  font-weight: 800;
+  margin-top :-250px;
+}
+
+.product-price-tag {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #e67e22; /* Warna orange harga */
+  margin-bottom: 20px;
+}
+
+.divider {
+  border: 0;
+  border-top: 1px solid #eee;
+  margin-bottom: 20px;
+}
+
+.label {
+  color: #777;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+
+.size-badge {
+  display: inline-block;
+  padding: 8px 20px;
+  border: 2px solid #333;
+  border-radius: 8px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+/* Tombol */
+.product-actions {
+ display: flex;
+  flex-direction: column; 
+  gap: 12px;
+  margin-bottom: 25px; /* Tambahkan margin bawah agar tidak menempel ke divider */
+  margin-top: 0;
+}
+
+.product-actions button {
+  width: 100%; /* Memastikan lebar tombol penuh */
+  padding: 16px;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+
+.btn-secondary {
+  background-color: #6f6868;
+  border: 2px solid #333;
+  color: #ffffff;
+}
+
+.btn-secondary:hover {
+  background-color: #333;
+  color: #fff;
+}
+
+.btn-primary {
+  background-color: #000;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background-color: #444;
+  transform: translateY(-2px);
+}
+
+/* Responsif untuk HP */
+@media (max-width: 768px) {
+  .product-container {
+    flex-direction: column;
+    margin: 10px;
+  }
+}

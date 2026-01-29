@@ -1,0 +1,37 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding-top: 70px; /* Supaya judul Hot Product gak tenggelam */
+  background-color: #ffffff;
+  
+}
+.product-section {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  margin: 40px auto;
+}
+.product-header-section {
+text-align: center;
+  font-size: 25px;
+  margin-bottom: 40px;
+  color: #1a1a1a;
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  list-style: none;
+}
+.hot-Product {
+  height: 63vh; 
+}
+.slogan-one {
+  height: 10vh;
+}

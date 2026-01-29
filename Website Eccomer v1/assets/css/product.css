@@ -1,0 +1,78 @@
+.product-section {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+.product-header-section {
+text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #1a1a1a;
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  list-style: none;
+}
+.product-card a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s ease;
+  border: 1px solid #efefef;
+}
+.product-card a:hover {
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  transform: translateY(-5px);
+}
+.product-image {
+  height: 320px; /* Tinggi gambar konsisten */
+  background-color: #eee;
+}
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* INFO PRODUK - Supaya teks gak nempel */
+.product-info {
+  padding: 15px;
+  background: #fff;
+}
+.product-info h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #333;
+}
+.price {
+  font-weight: 700;
+  color: #111;
+  font-size: 15px;
+}
+.category-button {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  flex-wrap: wrap; /* Supaya kalau layar kecil, dia turun ke bawah */
+}
+.category-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.category-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 100px; /* Bentuk kotak membulat seperti screenshot */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+  position: relative;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}

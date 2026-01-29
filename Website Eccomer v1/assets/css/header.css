@@ -1,0 +1,439 @@
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 20;
+    background-color: white;
+    border-bottom: 1px solid #eee;
+    padding: 10px 20px;
+    align-items: center;
+    box-shadow: 4px 0 10px rgba(0,0,0,0.15);
+}
+.header-navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+.left-group, .right-group {
+    flex: 1; 
+    display: flex;
+    align-items: center;
+}
+.left-group {
+    gap: 15px;
+}
+
+.hamburger {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 0; /* Benar-benar mentok ke batas padding inner */
+    margin-right: 20px; /* Memberi jarak dengan logo/elemen setelahnya */
+}
+/* HAMBURGER BUTTON */
+.hamburger {
+  font-size: 26px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px 10px;
+  transition: 0.3s;
+}
+
+.hamburger:hover {
+  color: #0d9488;
+  transform: scale(1.1);
+}
+
+/* SIDEBAR MENU */
+.hamburger-item {
+  position: fixed;
+  top: 60px;
+  left: -280px;               /* sembunyi di kiri */
+  width: 180px;
+  height: calc(100vh - 60px);
+  background: #ffffff;
+  box-shadow: 4px 0 20px rgba(0,0,0,0.12);
+  padding: 20px 16px;
+  transition: 0.35s ease;     /* animasi halus */
+  z-index: 999;
+}
+
+/* ACTIVE STATE */
+.hamburger-item.active {
+  left: 0;
+}
+
+/* MENU LINK */
+.menu-link {
+  display: flex;
+  align-items: center;
+  padding: 12px 14px;
+  margin-bottom: 8px;
+  color: #1f2937;
+  text-decoration: none;
+  font-family: system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 8px;
+  transition: 0.25s;
+}
+
+.menu-link:hover {
+  background: #f0fdfa;
+  color: #0d9488;
+  transform: translateX(6px);
+}
+
+.logo {
+    height: 35px;
+}
+.search {
+  flex-grow: 1;
+  max-width: 600px;
+  margin: 0 40px;
+}
+
+.search-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px 15px;
+  padding-right: 45px; /* ruang buat ikon */
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background-color: #f8f8f8;
+  outline: none;
+  transition: 0.3s;
+}
+.search-input:focus {
+  border-color: #0d9488;
+  background-color: #fff;
+}
+.search-btn {
+  position: absolute;
+  right: 12px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 0;
+}
+
+.search-icon {
+  width: 18px;
+  height: 18px;
+  color: #888;
+}
+
+.search-btn:hover .search-icon {
+  color: #0d9488;
+}
+.right-group {
+  position: relative;
+}
+.cart {
+     position: relative;
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+.cart-sidebar {
+  position: fixed;
+  right: 0;
+  top: 0;
+  width: 250px;
+  height: 100vh;
+  background: white;
+  box-shadow: 4px 0 10px rgba(0,0,0,0.15);
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  transform: translateX(100%);
+  transition: 0.3s ease;
+}
+
+.cart-sidebar.active {
+  transform: translateX(0);
+}
+.cart-overlay {
+  position: fixed;
+  inset: 0;                 /* full layar */
+  background: rgba(0,0,0,0.4);
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.3s;
+  z-index: 2;
+}
+.cart-overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+.cart-close {
+  position: relative;   /* 🔥 INI KUNCI */
+  color: rgb(45, 19, 19);
+  padding: 10px;
+  z-index: 2002;
+}
+.close-button {
+    text-decoration: none;
+    font-family: system-ui, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    display: flex;
+    justify-content: flex-end;
+    margin: 10px;
+}
+.cart-actions {
+  margin-top: 2vh;              /* dorong tombol ke bawah cart */
+  display: flex;
+  flex-direction: column;        /* 🔥 bikin vertikal */
+  gap: 12px;                     /* jarak antar tombol */
+  padding: 16px;
+}
+.cart-view-button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 5px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  background: white;
+  border: 1px solid #4b5563;
+  color:#888
+}
+.cart-checkou-button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 5px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  background: #374151; /* bg-gray-700 */
+  color: white;
+  border: 1px solid #4b5563;
+}
+.cart-countinue {
+    font-size: 13px;
+    color: #6b7280;
+    text-align: center;
+    text-decoration: underline;
+    cursor: pointer;
+    margin-top: 10px;
+    border:none;
+    background-color: white;
+}
+.login-button {
+  width: 20vh;
+  padding: 12px;
+  border-radius: 5px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  background: #374151;
+  color: white;
+  border: 1px solid #4b5563;
+  margin-left: 15vh;
+  text-align: center;
+  text-decoration: none;
+  display: none;
+}
+
+
+.login-button.active {
+  display: block;
+}
+
+
+.profile {
+  display: none;
+}
+
+.profile.active {
+  display: block;
+  background: none;     
+  border: none;         
+  padding: 0;           
+  cursor: pointer;      
+  outline: none;        
+}
+.profile-container {
+    position: relative;
+    display: inline-block;
+    margin-left: 15vh;
+}
+
+.profile-photo {
+    max-height: 5vh;
+    display: block;
+    border: none;
+    outline: none;
+    margin-left: 0;
+}
+.logout-menu {
+    display: none;
+    position: absolute; /* Membuatnya melayang */
+    top: 110%;          /* Muncul tepat di bawah foto profil */
+    right: 0;           /* Rata kanan dengan foto profil */
+    padding: 10px 20px;
+    background-color: white;
+    color: white;
+    border-radius: 6px;
+    font-family: sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    white-space: nowrap; /* Agar teks Logout tidak terpotong ke bawah */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    z-index: 10;       /* Pastikan di atas elemen lain */
+}
+.logout-menu.active {
+    display: block;
+}
+.Logout-btn {
+    color: black;
+    text-decoration: none;
+}
+.logout-menu.active {
+  display :block;
+}
+/* RESPONSIVE UNTUK MOBILE (ANDROID/IOS) */
+@media (max-width: 768px) {
+    
+    /* 1. Sembunyikan search bar bawaan jika terlalu sempit, atau buat full width */
+    .search {
+        display: none; /* Biasanya di mobile search dipindah ke ikon atau menu */
+        /* Jika ingin tetap ada: margin: 0 10px; max-width: 100%; */
+    }
+
+    /* 2. Sesuaikan group kiri dan kanan agar tidak tabrakan */
+    .left-group, .right-group {
+        flex: none; 
+    }
+
+    .header-navbar {
+        justify-content: space-between;
+    }
+
+    /* 3. Perbaiki posisi Profile & Login yang pakai vh/margin besar */
+    .profile-container, .login-button {
+        margin-left: 10px; /* Hilangkan 15vh karena di mobile terlalu jauh */
+    }
+
+    .login-button {
+        width: auto;
+        padding: 8px 15px;
+        font-size: 13px;
+    }
+
+    /* 4. Sesuaikan ukuran Sidebar agar pas di layar kecil */
+    .hamburger-item {
+        width: 70%; /* Lebar sidebar 70% dari layar ponsel */
+        left: -80%; 
+    }
+
+    .hamburger-item.active {
+        left: 0;
+    }
+
+    /* 5. Sesuaikan ukuran Cart Sidebar */
+    .cart-sidebar {
+        width: 100%; /* Cart memenuhi layar di mobile agar lega */
+    }
+
+    /* 6. Atur Logo agar tidak terlalu besar */
+    .logo {
+        height: 28px;
+    }
+}
+.cart-badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: red;
+  color: white;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 50%;
+  font-weight: bold;
+}
+/* Container Utama Hasil Search */
+.search-result {
+  position: absolute;
+  top: calc(100% + 10px); /* Jarak tipis dari bar input */
+  left: 0;
+  width: 100%;
+  background: #ffffff;
+  border-radius: 12px; /* Lebih rounded */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1), 0 4px 10px rgba(0, 0, 0, 0.05);
+  max-height: 400px;
+  overflow-y: auto;
+  display: none;
+  z-index: 1000;
+  border: 1px solid #f0f0f0;
+  backdrop-filter: blur(10px); /* Efek kaca tipis jika background sedikit transparan */
+}
+
+/* Kustomisasi Scrollbar agar tidak kaku */
+.search-result::-webkit-scrollbar {
+  width: 6px;
+}
+.search-result::-webkit-scrollbar-thumb {
+  background: #d1d1d1;
+  border-radius: 10px;
+}
+
+/* Card Item */
+.search-item-card {
+  padding: 12px 16px;
+  cursor: pointer;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  transition: all 0.2s ease-in-out; /* Animasi halus saat hover */
+  border-bottom: 1px solid #f9f9f9;
+}
+
+.search-item-card:last-child {
+  border-bottom: none;
+}
+
+.search-item-card:hover {
+  background: #f8f9fa;
+  padding-left: 20px; /* Efek sedikit bergeser saat di-hover */
+}
+
+/* Gambar Produk */
+.search-item-card img {
+  width: 45px;
+  height: 45px;
+  object-fit: cover; /* Agar gambar tidak gepeng */
+  border-radius: 8px;
+  background: #eee;
+}
+
+/* Text Produk */
+.search-item-card span {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Pesan "No product found" */
+.no-result {
+  padding: 20px;
+  text-align: center;
+  color: #888;
+  font-size: 14px;
+}

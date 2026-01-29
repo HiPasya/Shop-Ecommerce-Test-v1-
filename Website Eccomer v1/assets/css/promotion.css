@@ -1,0 +1,43 @@
+/* Container Utama */
+.info-bar {
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px 20px;
+  gap: 20px;
+  font-family: sans-serif;
+  color: rgb(0, 0, 0);
+}
+
+/* Styling Tiap Item */
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Styling Icon */
+.icon {
+  font-size: 18px;
+}
+
+/* Garis Pemisah (Vertical Line) */
+.divider {
+  width: 1px;
+  height: 20px;
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Responsif untuk HP */
+@media (max-width: 600px) {
+  .info-bar {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .divider {
+    display: none; /* Sembunyikan garis pemisah di layar kecil */
+  }
+}
